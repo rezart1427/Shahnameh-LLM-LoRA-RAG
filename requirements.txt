@@ -1,0 +1,21 @@
+# Install a CUDA build of PyTorch first if needed: https://pytorch.org/get-started/locally/
+torch
+transformers>=4.56
+peft>=0.18.0
+trl
+bitsandbytes
+accelerate
+datasets
+sentence-transformers
+scikit-learn
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+rich
+tqdm
+requests
+google-generativeai
+jupyter
+ipywidgets

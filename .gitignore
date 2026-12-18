@@ -1,0 +1,11 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Training outputs created by notebooks/2_finetune_lora.ipynb
+mistral-finetuned-lora/
+checkpoint-*/
+training_results/
+notebooks/ESE577_chatbot_adapter_cosine10/
